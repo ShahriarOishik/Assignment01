@@ -152,9 +152,623 @@
             </div>
         </div>
     </section>
-    <section class="creative-section">
-
+    <section class="conference-facts">
+        <div class="facts-header">
+            <h2>Conference at a Glance</h2>
+        </div>
+        <div class="facts-grid">
+            <div class="fact-card">
+                <span class="fact-number">3</span>
+                <span class="fact-label">Days</span>
+                <span class="fact-desc">September 18-20, 2026</span>
+            </div>
+            <div class="fact-divider"></div>
+            <div class="fact-card">
+                <span class="fact-number">4,000+</span>
+                <span class="fact-label">Attendees</span>
+                <span class="fact-desc">Engineers, founders and creators</span>
+            </div>
+            <div class="fact-divider"></div>
+            <div class="fact-card">
+                <span class="fact-number">48</span>
+                <span class="fact-label">Sessions</span>
+                <span class="fact-desc">Talks, workshops and panels</span>
+            </div>
+            <div class="fact-divider"></div>
+            <div class="fact-card">
+                <span class="fact-number">SF</span>
+                <span class="fact-label">San Francisco</span>
+                <span class="fact-desc">Moscone Center</span>
+            </div>
+        </div>
     </section>
+    <section class="schedule-section" id="schedule">
+        <input type="radio" name="day" id="day1" class="day-radio" checked>
+        <input type="radio" name="day" id="day2" class="day-radio">
+        <input type="radio" name="day" id="day3" class="day-radio">
+
+        <div class="schedule-container">
+
+            <div class="schedule-heading">
+                <div>
+                    <span class="section-label">CONFERENCE PROGRAM</span>
+                    <h2>Explore the Schedule</h2>
+                    <p>
+                        Discover technical talks, workshops, panels, and networking
+                        sessions planned throughout DevConf 2026.
+                    </p>
+                </div>
+            </div>
+
+            <div class="schedule-day-selector" aria-label="Select conference day">
+                <label for="day1" class="day-button">
+                    <span>Day 1</span>
+                    <small>September 18</small>
+                </label>
+                <label for="day2" class="day-button">
+                    <span>Day 2</span>
+                    <small>September 19</small>
+                </label>
+                <label for="day3" class="day-button">
+                    <span>Day 3</span>
+                    <small>September 20</small>
+                </label>
+            </div>
+
+            <!-- Day 1 Events -->
+            <div class="day-events day1-events">
+                <div class="schedule-track">
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">8:00 AM – 9:00 AM</span>
+                            <span class="event-category">Registration</span>
+                            <h3>Check-in &amp; Breakfast</h3>
+                            <p class="event-description">Pick up your badge, grab a coffee, and meet fellow attendees
+                                before the opening keynote.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Lobby</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">9:00 AM – 10:00 AM</span>
+                            <span class="event-category">Keynote</span>
+                            <h3>Opening Keynote: The Future of AI</h3>
+                            <p class="event-description">An exploration of where artificial intelligence is heading and
+                                how it will reshape the tools we build.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Andrej Karpathy</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">10:30 AM – 11:30 AM</span>
+                            <span class="event-category">Talk</span>
+                            <h3>Scaling Systems to 100M Users</h3>
+                            <p class="event-description">Lessons learned from building infrastructure that handles
+                                massive scale without breaking.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hall A</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Demis Hassabis</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">11:45 AM – 12:30 PM</span>
+                            <span class="event-category">Workshop</span>
+                            <h3>Building with Serverless Functions</h3>
+                            <p class="event-description">Hands-on workshop covering patterns for building modern
+                                serverless applications.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Workshop Room 1</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>45 min</div>
+                            </div>
+                            <span class="event-speaker">Gray Marcus</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">2:00 PM – 3:00 PM</span>
+                            <span class="event-category">Panel</span>
+                            <h3>The State of Open Source</h3>
+                            <p class="event-description">Industry leaders discuss the health, direction, and future of
+                                the open-source ecosystem.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hall B</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Multiple Speakers</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">3:30 PM – 4:30 PM</span>
+                            <span class="event-category">Talk</span>
+                            <h3>Zero Trust Security in Practice</h3>
+                            <p class="event-description">A deep dive into implementing zero trust architecture in modern
+                                cloud-native environments.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Mustafa Suleyman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 2 Events -->
+            <div class="day-events day2-events">
+                <div class="schedule-track">
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">9:00 AM – 10:00 AM</span>
+                            <span class="event-category">Keynote</span>
+                            <h3>Day 2 Keynote: Developer Experience</h3>
+                            <p class="event-description">Why developer experience matters more than ever and how to
+                                design tools that developers love.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Gray Marcus</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">10:30 AM – 11:30 AM</span>
+                            <span class="event-category">Talk</span>
+                            <h3>Real-Time Collaboration at Scale</h3>
+                            <p class="event-description">Building collaborative editing systems that feel instant, even
+                                with thousands of concurrent users.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hall A</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Guest Speaker</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">11:45 AM – 1:00 PM</span>
+                            <span class="event-category">Workshop</span>
+                            <h3>Advanced CSS Architecture</h3>
+                            <p class="event-description">Master modern CSS techniques including container queries,
+                                cascade layers, and design tokens.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Workshop Room 1</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>75 min</div>
+                            </div>
+                            <span class="event-speaker">Workshop Team</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">2:00 PM – 3:00 PM</span>
+                            <span class="event-category">Talk</span>
+                            <h3>Building for the Edge</h3>
+                            <p class="event-description">How edge computing is changing application architecture and
+                                what it means for frontend developers.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Guest Speaker</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">3:30 PM – 5:00 PM</span>
+                            <span class="event-category">Hackathon</span>
+                            <h3>Hackathon Kickoff</h3>
+                            <p class="event-description">Form your team, pick a challenge, and start building. Mentors
+                                will be available throughout.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hackathon Hall</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>90 min</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 3 Events -->
+            <div class="day-events day3-events">
+                <div class="schedule-track">
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">9:00 AM – 10:00 AM</span>
+                            <span class="event-category">Keynote</span>
+                            <h3>Day 3 Keynote: What's Next</h3>
+                            <p class="event-description">A forward-looking talk on emerging technologies and trends that
+                                will define the next decade.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Andrej Karpathy</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">10:30 AM – 11:30 AM</span>
+                            <span class="event-category">Talk</span>
+                            <h3>AI-Powered Development Tools</h3>
+                            <p class="event-description">How AI is transforming the way we write, test, and debug code.
+                            </p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hall A</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">Guest Speaker</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">11:45 AM – 1:00 PM</span>
+                            <span class="event-category">Workshop</span>
+                            <h3>Database Design Masterclass</h3>
+                            <p class="event-description">From schema design to query optimization — everything you need
+                                to build performant data layers.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Workshop Room 1</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>75 min</div>
+                            </div>
+                            <span class="event-speaker">Workshop Team</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">2:00 PM – 3:30 PM</span>
+                            <span class="event-category">Hackathon</span>
+                            <h3>Hackathon Judging &amp; Demos</h3>
+                            <p class="event-description">Teams present their projects to a panel of judges. Come watch
+                                and vote for your favorite.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Hackathon Hall</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>90 min</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-point"></div>
+                        <div class="event-card">
+                            <span class="event-time">4:00 PM – 5:00 PM</span>
+                            <span class="event-category">Closing</span>
+                            <h3>Awards &amp; Closing Ceremony</h3>
+                            <p class="event-description">Hackathon winners, community awards, and a look back at the
+                                best moments from DevConf 2026.</p>
+                            <div class="event-details">
+                                <div class="event-detail"><span class="event-detail-icon">📍</span>Main Stage</div>
+                                <div class="event-detail"><span class="event-detail-icon">⏱</span>60 min</div>
+                            </div>
+                            <span class="event-speaker">All Speakers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section class="sponsor-story" aria-labelledby="sponsors-heading">
+        <div class="sponsor-stage">
+            <header class="sponsor-header">
+                <p class="sponsor-header__label" id="sponsors-heading">
+                    DevConf partners
+                </p>
+
+                <p class="sponsor-header__hint">
+                    Continue scrolling to explore every tier
+                </p>
+            </header>
+
+            <!-- ===================================================
+           PRESENTING SPONSOR
+           =================================================== -->
+            <article class="sponsor-panel sponsor-panel--presenting">
+                <div class="tier-copy">
+                    <span class="tier-kicker">Highest partnership tier</span>
+
+                    <h2 class="tier-title">Presented by</h2>
+
+                    <p class="tier-description">
+                        The principal partner supporting the complete DevConf experience,
+                        including the main stage, developer lounge, and community program.
+                    </p>
+
+                    <div class="tier-meta">
+                        <span>Main stage partner</span>
+                        <span>Developer lounge</span>
+                        <span>Community grants</span>
+                    </div>
+                </div>
+
+                <div class="logo-grid logo-grid--presenting">
+                    <a class="sponsor-card sponsor-card--hero" href="#" aria-label="Visit NovaCloud">
+                        <div class="sponsor-logo">
+                            <strong>NovaCloud</strong>
+                            <small>Presenting partner</small>
+                        </div>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ===================================================
+           PLATINUM PARTNERS
+           =================================================== -->
+            <article class="sponsor-panel sponsor-panel--platinum">
+                <div class="tier-copy">
+                    <span class="tier-kicker">Platinum tier</span>
+
+                    <h2 class="tier-title">Platinum partners</h2>
+
+                    <p class="tier-description">
+                        Strategic technology partners powering workshops, cloud labs,
+                        hackathon infrastructure, and advanced technical sessions.
+                    </p>
+
+                    <div class="tier-meta">
+                        <span>4 partners</span>
+                        <span>Technical workshops</span>
+                        <span>Hackathon mentors</span>
+                    </div>
+                </div>
+
+                <div class="logo-grid logo-grid--platinum">
+                    <a class="sponsor-card" href="#" aria-label="Visit Vertex AI">
+                        <div class="sponsor-logo">
+                            <strong>Vertex AI</strong>
+                            <small>Artificial intelligence</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Orbit Systems">
+                        <div class="sponsor-logo">
+                            <strong>Orbit Systems</strong>
+                            <small>Cloud infrastructure</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Northstar Labs">
+                        <div class="sponsor-logo">
+                            <strong>Northstar Labs</strong>
+                            <small>Developer platform</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Quantum Stack">
+                        <div class="sponsor-logo">
+                            <strong>Quantum Stack</strong>
+                            <small>Data engineering</small>
+                        </div>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ===================================================
+           GOLD PARTNERS
+           =================================================== -->
+            <article class="sponsor-panel sponsor-panel--gold">
+                <div class="tier-copy">
+                    <span class="tier-kicker">Gold tier</span>
+
+                    <h2 class="tier-title">Gold partners</h2>
+
+                    <p class="tier-description">
+                        Product and platform teams contributing engineering expertise,
+                        career opportunities, technical demonstrations, and conference
+                        resources.
+                    </p>
+
+                    <div class="tier-meta">
+                        <span>6 partners</span>
+                        <span>Expo hall</span>
+                        <span>Recruiting sessions</span>
+                    </div>
+                </div>
+
+                <div class="logo-grid logo-grid--gold">
+                    <a class="sponsor-card" href="#" aria-label="Visit CodeFlow">
+                        <div class="sponsor-logo">
+                            <strong>CodeFlow</strong>
+                            <small>Developer tools</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit BrightDB">
+                        <div class="sponsor-logo">
+                            <strong>BrightDB</strong>
+                            <small>Database platform</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit SecureGrid">
+                        <div class="sponsor-logo">
+                            <strong>SecureGrid</strong>
+                            <small>Application security</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit PixelForge">
+                        <div class="sponsor-logo">
+                            <strong>PixelForge</strong>
+                            <small>Frontend platform</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit ShipFast">
+                        <div class="sponsor-logo">
+                            <strong>ShipFast</strong>
+                            <small>Deployment automation</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit DataWave">
+                        <div class="sponsor-logo">
+                            <strong>DataWave</strong>
+                            <small>Analytics infrastructure</small>
+                        </div>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ===================================================
+           COMMUNITY PARTNERS
+           =================================================== -->
+            <article class="sponsor-panel sponsor-panel--community">
+                <div class="tier-copy">
+                    <span class="tier-kicker">Community tier</span>
+
+                    <h2 class="tier-title">Community partners</h2>
+
+                    <p class="tier-description">
+                        Local groups, open-source communities, education organizations,
+                        and media partners helping make DevConf accessible and inclusive.
+                    </p>
+
+                    <div class="tier-meta">
+                        <span>8 partners</span>
+                        <span>Open source</span>
+                        <span>Education and media</span>
+                    </div>
+                </div>
+
+                <div class="logo-grid logo-grid--community">
+                    <a class="sponsor-card" href="#" aria-label="Visit JS Collective">
+                        <div class="sponsor-logo">
+                            <strong>JS Collective</strong>
+                            <small>Community</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Open Source Hub">
+                        <div class="sponsor-logo">
+                            <strong>Open Source Hub</strong>
+                            <small>Foundation</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Women Who Build">
+                        <div class="sponsor-logo">
+                            <strong>Women Who Build</strong>
+                            <small>Community</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Dev Weekly">
+                        <div class="sponsor-logo">
+                            <strong>Dev Weekly</strong>
+                            <small>Media</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Code Academy">
+                        <div class="sponsor-logo">
+                            <strong>Code Academy</strong>
+                            <small>Education</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Rust Guild">
+                        <div class="sponsor-logo">
+                            <strong>Rust Guild</strong>
+                            <small>Community</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Cloud Native Group">
+                        <div class="sponsor-logo">
+                            <strong>Cloud Native Group</strong>
+                            <small>Community</small>
+                        </div>
+                    </a>
+
+                    <a class="sponsor-card" href="#" aria-label="Visit Build Local">
+                        <div class="sponsor-logo">
+                            <strong>Build Local</strong>
+                            <small>Community</small>
+                        </div>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ===================================================
+           FINAL CTA
+           =================================================== -->
+            <article class="sponsor-panel sponsor-panel--cta">
+                <div class="sponsor-cta">
+                    <span class="tier-kicker">Partner with DevConf</span>
+
+                    <h2>Put your product in front of builders.</h2>
+
+                    <p>
+                        Reach engineering leaders, founders, maintainers, students, and
+                        technical decision-makers through workshops, demonstrations,
+                        recruiting, and community experiences.
+                    </p>
+
+                    <a href="#sponsorship-details">
+                        Download sponsorship prospectus
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <!--
+      These elements are intentionally empty and invisible.
+      Each one creates the scroll progress for one sponsor tier.
+    -->
+        <div class="sponsor-steps" aria-hidden="true">
+            <div class="sponsor-step sponsor-step--presenting"></div>
+            <div class="sponsor-step sponsor-step--platinum"></div>
+            <div class="sponsor-step sponsor-step--gold"></div>
+            <div class="sponsor-step sponsor-step--community"></div>
+            <div class="sponsor-step sponsor-step--cta"></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img alt="DevConf logo" src="assets/footer-logo.png" class="footer-logo">
+                </div>
+                <nav class="footer-social" aria-label="Social media links">
+                    <img class="icon" src="./assets/discord-color-icon.png" alt="">
+                    <img class="icon" src="" alt="">
+                    <img class="icon" src="" alt="">
+                    <img class="icon" src="" alt="">
+                    <img class="icon" src="" alt="">
+                </nav>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DevConf. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>

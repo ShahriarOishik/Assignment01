@@ -305,3 +305,1262 @@
     background-color: #e6e6e6;
     color: #2563eb;
 }
+
+.conference-facts {
+    padding: 60px 100px;
+    background-color: #0d1b2a;
+    color: white;
+}
+
+.facts-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.facts-header h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+}
+
+.facts-grid {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.fact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+    padding: 20px;
+}
+
+.fact-number {
+    font-size: 56px;
+    font-weight: 800;
+    color: #60a5fa;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.fact-label {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.fact-desc {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.fact-divider {
+    width: 1px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* =========================
+   SCHEDULE SECTION
+========================= */
+
+.schedule-section {
+    --schedule-blue: #2458e6;
+    --schedule-dark: #0c1b2a;
+    --schedule-muted: #687386;
+    --schedule-border: #dde3eb;
+    --schedule-background: #f6f8fb;
+    --schedule-card-background: #ffffff;
+    --schedule-gap: 20px;
+
+    position: relative;
+    padding: 100px 24px;
+    background: var(--schedule-background);
+    color: var(--schedule-dark);
+}
+
+.schedule-container {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+}
+
+/* Hidden radio inputs */
+.day-radio {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Hide all day events by default */
+.day-events {
+    display: none;
+}
+
+/* Show the active day's events */
+#day1:checked~.schedule-container .day1-events {
+    display: block;
+}
+
+#day2:checked~.schedule-container .day2-events {
+    display: block;
+}
+
+#day3:checked~.schedule-container .day3-events {
+    display: block;
+}
+
+/* =========================
+   SECTION HEADING
+========================= */
+
+.schedule-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 38px;
+}
+
+.section-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--schedule-blue);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.schedule-heading h2 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+}
+
+.schedule-heading p {
+    max-width: 620px;
+    margin: 16px 0 0;
+    color: var(--schedule-muted);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.full-schedule-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    color: var(--schedule-blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.full-schedule-link span {
+    transition: transform 180ms ease;
+}
+
+.full-schedule-link:hover span {
+    transform: translateX(4px);
+}
+
+.full-schedule-link:focus-visible {
+    outline: 3px solid rgba(36, 88, 230, 0.25);
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+/* =========================
+   DAY SELECTOR
+========================= */
+
+.schedule-day-selector {
+    display: inline-flex;
+    gap: 8px;
+    padding: 6px;
+    margin-bottom: 42px;
+    border: 1px solid var(--schedule-border);
+    border-radius: 14px;
+    background: #ffffff;
+}
+
+.day-button {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 135px;
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: var(--schedule-muted);
+    cursor: pointer;
+    transition:
+        color 180ms ease,
+        background-color 180ms ease,
+        box-shadow 180ms ease;
+}
+
+.day-button span {
+    font-size: 0.95rem;
+    font-weight: 750;
+}
+
+.day-button small {
+    margin-top: 3px;
+    font-size: 0.72rem;
+}
+
+.day-button:hover {
+    background: #f2f5fa;
+    color: var(--schedule-dark);
+}
+
+/* Active day button styles via :checked */
+#day1:checked~.schedule-container label[for="day1"],
+#day2:checked~.schedule-container label[for="day2"],
+#day3:checked~.schedule-container label[for="day3"] {
+    background: var(--schedule-dark);
+    color: #ffffff;
+    box-shadow: 0 7px 20px rgba(12, 27, 42, 0.16);
+}
+
+.day-button:focus-visible {
+    outline: 3px solid rgba(36, 88, 230, 0.3);
+    outline-offset: 2px;
+}
+
+/* =========================
+   TIMELINE TRACK (scrollable)
+========================= */
+
+.day-events {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 16px;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.day-events::-webkit-scrollbar {
+    height: 6px;
+}
+
+.day-events::-webkit-scrollbar-track {
+    background: #e8ecf1;
+    border-radius: 10px;
+}
+
+.day-events::-webkit-scrollbar-thumb {
+    background: #b0bac9;
+    border-radius: 10px;
+}
+
+.day-events::-webkit-scrollbar-thumb:hover {
+    background: #8a96a8;
+}
+
+.schedule-track {
+    position: relative;
+    display: flex;
+    gap: var(--schedule-gap);
+    width: max-content;
+    padding: 0 4px;
+    padding-bottom: 8px;
+}
+
+/* Horizontal timeline line */
+.schedule-track::before {
+    position: absolute;
+    top: 24px;
+    right: 0;
+    left: 0;
+    z-index: 0;
+    height: 2px;
+    background: #cad3e0;
+    content: "";
+}
+
+/* =========================
+   TIMELINE ITEMS
+========================= */
+
+.timeline-item {
+    position: relative;
+    flex: 0 0 300px;
+    min-width: 0;
+    padding-top: 57px;
+}
+
+/* Point on horizontal timeline */
+.timeline-point {
+    position: absolute;
+    top: 15px;
+    left: 28px;
+    z-index: 2;
+    width: 20px;
+    height: 20px;
+    border: 5px solid var(--schedule-background);
+    border-radius: 50%;
+    background: var(--schedule-blue);
+    box-shadow: 0 0 0 2px var(--schedule-blue);
+}
+
+/* Connector from point to card */
+.timeline-item::after {
+    position: absolute;
+    top: 33px;
+    left: 37px;
+    z-index: 1;
+    width: 2px;
+    height: 25px;
+    background: #cad3e0;
+    content: "";
+}
+
+/* =========================
+   EVENT CARD
+========================= */
+
+.event-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 330px;
+    padding: 24px;
+    border: 1px solid var(--schedule-border);
+    border-radius: 16px;
+    background: var(--schedule-card-background);
+    box-shadow: 0 8px 25px rgba(12, 27, 42, 0.05);
+    transition:
+        transform 200ms ease,
+        border-color 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.event-card:hover {
+    border-color: rgba(36, 88, 230, 0.35);
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(12, 27, 42, 0.1);
+}
+
+.event-time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    color: var(--schedule-blue);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.event-time::before {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+    content: "";
+}
+
+.event-category {
+    display: inline-flex;
+    align-self: flex-start;
+    padding: 6px 9px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    background: #eef3ff;
+    color: var(--schedule-blue);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.event-card h3 {
+    margin: 0;
+    color: var(--schedule-dark);
+    font-size: 1.12rem;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.event-description {
+    margin: 12px 0 20px;
+    color: var(--schedule-muted);
+    font-size: 0.86rem;
+    line-height: 1.55;
+}
+
+.event-details {
+    display: grid;
+    gap: 9px;
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid #edf0f4;
+}
+
+.event-detail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #566174;
+    font-size: 0.78rem;
+}
+
+.event-detail-icon {
+    display: grid;
+    width: 22px;
+    height: 22px;
+    place-items: center;
+    border-radius: 6px;
+    background: #f1f4f8;
+    font-size: 0.7rem;
+}
+
+.event-speaker {
+    margin-top: 17px;
+    color: var(--schedule-dark);
+    font-size: 0.82rem;
+    font-weight: 700;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+    .schedule-section {
+        padding: 80px 20px;
+    }
+
+    .schedule-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .schedule-day-selector {
+        width: 100%;
+    }
+
+    .day-button {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .timeline-item {
+        flex: 0 0 260px;
+    }
+}
+
+@media (max-width: 600px) {
+    .schedule-section {
+        padding: 65px 16px;
+    }
+
+    .schedule-day-selector {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .day-button {
+        padding: 10px 8px;
+    }
+
+    .day-button span {
+        font-size: 0.82rem;
+    }
+
+    .day-button small {
+        font-size: 0.63rem;
+    }
+
+    .event-card {
+        min-height: 310px;
+        padding: 21px;
+    }
+
+    .timeline-item {
+        flex: 0 0 240px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .day-events {
+        scroll-behavior: auto;
+    }
+
+    .event-card {
+        transition: none;
+    }
+}
+
+:root {
+    --navy: #081421;
+    --navy-soft: #102033;
+    --blue: #2f61f2;
+    --light-blue: #9ab4ff;
+    --white: #ffffff;
+    --muted: rgba(255, 255, 255, 0.68);
+    --border: rgba(255, 255, 255, 0.14);
+    --panel-radius: 20px;
+    --content-width: 1180px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/*
+      Demo content before and after the sponsor section.
+      Remove these sections when integrating into the real landing page.
+    */
+.normal-section {
+    min-height: 82vh;
+    display: grid;
+    place-items: center;
+    padding: 80px 24px;
+    background: #fff;
+    text-align: center;
+}
+
+.normal-section:nth-of-type(3) {
+    background: #f5f7fb;
+}
+
+.normal-section__inner {
+    width: min(800px, 100%);
+}
+
+.normal-section h1,
+.normal-section h2 {
+    margin: 0;
+    font-size: clamp(2.5rem, 7vw, 5.4rem);
+    line-height: 0.98;
+    letter-spacing: -0.06em;
+}
+
+.normal-section p {
+    max-width: 650px;
+    margin: 24px auto 0;
+    color: #687386;
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+/* =======================================================
+       SPONSOR SCROLL STORY
+       ======================================================= */
+
+/*
+      Each step creates a separate view timeline.
+      timeline-scope makes those timelines available to the
+      sticky panels elsewhere inside this same section.
+    */
+.sponsor-story {
+    position: relative;
+    min-height: 600vh;
+    background: var(--navy);
+
+    timeline-scope:
+        --tier-presenting,
+        --tier-platinum,
+        --tier-gold,
+        --tier-community,
+        --tier-cta;
+}
+
+/*
+      The stage remains fixed while the invisible step elements
+      move behind it. The sponsor text and logos never translate.
+    */
+.sponsor-stage {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 100vh;
+    min-height: 650px;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+    background:
+        radial-gradient(circle at 16% 18%,
+            rgba(47, 97, 242, 0.22),
+            transparent 34%),
+        radial-gradient(circle at 82% 76%,
+            rgba(119, 76, 255, 0.15),
+            transparent 31%),
+        linear-gradient(145deg, #0b1928 0%, #07111d 76%);
+}
+
+.sponsor-stage::before {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    opacity: 0.2;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px);
+    background-size: 64px 64px;
+    mask-image: linear-gradient(to bottom, black, transparent 93%);
+    content: "";
+}
+
+.sponsor-stage::after {
+    position: absolute;
+    inset: auto -18vw -38vh;
+    z-index: -1;
+    height: 70vh;
+    border-radius: 50%;
+    background: rgba(47, 97, 242, 0.08);
+    filter: blur(80px);
+    content: "";
+}
+
+.sponsor-header {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 30;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 26px clamp(22px, 5vw, 70px);
+    pointer-events: none;
+}
+
+.sponsor-header__label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.75rem;
+    font-weight: 850;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.sponsor-header__label::before {
+    width: 30px;
+    height: 2px;
+    background: var(--blue);
+    content: "";
+}
+
+.sponsor-header__hint {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 0.78rem;
+}
+
+/* =======================================================
+       FIXED PANELS
+       ======================================================= */
+
+.sponsor-panel {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: minmax(260px, 0.86fr) minmax(0, 1.55fr);
+    align-items: center;
+    gap: clamp(40px, 7vw, 105px);
+    width: min(var(--content-width), calc(100% - 110px));
+    height: 100%;
+    margin: auto;
+    padding-top: 90px;
+    padding-bottom: 55px;
+
+    /*
+        Default state. Panels remain in exactly the same position.
+        Only opacity, blur, and subtle scale are animated.
+      */
+    visibility: hidden;
+    opacity: 0;
+    filter: blur(8px);
+    transform: scale(0.985);
+    transform-origin: center;
+    pointer-events: none;
+
+    animation-duration: 1ms;
+    animation-timing-function: linear;
+    animation-fill-mode: both;
+}
+
+/*
+      The lifecycle is:
+      0%–18%   fade in
+      18%–72%  remain fixed and fully visible
+      72%–92%  fade out
+      92%–100% clear gap
+    */
+@keyframes tier-appear-hold-disappear {
+    0% {
+        visibility: visible;
+        opacity: 0;
+        filter: blur(8px);
+        transform: scale(0.985);
+        pointer-events: none;
+    }
+
+    18% {
+        visibility: visible;
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+        pointer-events: auto;
+    }
+
+    72% {
+        visibility: visible;
+        opacity: 1;
+        filter: blur(0);
+        transform: scale(1);
+        pointer-events: auto;
+    }
+
+    92% {
+        visibility: visible;
+        opacity: 0;
+        filter: blur(8px);
+        transform: scale(0.985);
+        pointer-events: none;
+    }
+
+    100% {
+        visibility: hidden;
+        opacity: 0;
+        filter: blur(8px);
+        transform: scale(0.985);
+        pointer-events: none;
+    }
+}
+
+/*
+      Each sponsor panel listens to its matching invisible step.
+      No JavaScript is involved.
+    */
+.sponsor-panel--presenting {
+    animation-name: tier-appear-hold-disappear;
+    animation-timeline: --tier-presenting;
+    animation-range: cover 0% cover 100%;
+}
+
+.sponsor-panel--platinum {
+    animation-name: tier-appear-hold-disappear;
+    animation-timeline: --tier-platinum;
+    animation-range: cover 0% cover 100%;
+}
+
+.sponsor-panel--gold {
+    animation-name: tier-appear-hold-disappear;
+    animation-timeline: --tier-gold;
+    animation-range: cover 0% cover 100%;
+}
+
+.sponsor-panel--community {
+    animation-name: tier-appear-hold-disappear;
+    animation-timeline: --tier-community;
+    animation-range: cover 0% cover 100%;
+}
+
+.sponsor-panel--cta {
+    animation-name: tier-appear-hold-disappear;
+    animation-timeline: --tier-cta;
+    animation-range: cover 0% cover 100%;
+}
+
+/* =======================================================
+       TIER COPY
+       ======================================================= */
+
+.tier-copy {
+    max-width: 470px;
+}
+
+.tier-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    margin-bottom: 18px;
+    color: var(--light-blue);
+    font-size: 0.72rem;
+    font-weight: 850;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.tier-kicker::before {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+    box-shadow: 0 0 0 6px rgba(47, 97, 242, 0.14);
+    content: "";
+}
+
+.tier-title {
+    margin: 0;
+    font-size: clamp(2.8rem, 6vw, 6rem);
+    line-height: 0.92;
+    letter-spacing: -0.065em;
+}
+
+.tier-description {
+    margin: 26px 0 0;
+    color: var(--muted);
+    font-size: clamp(0.94rem, 1.25vw, 1.08rem);
+    line-height: 1.75;
+}
+
+.tier-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 27px;
+}
+
+.tier-meta span {
+    padding: 8px 11px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: rgba(255, 255, 255, 0.73);
+    font-size: 0.73rem;
+}
+
+/* =======================================================
+       LOGO GRIDS
+       ======================================================= */
+
+.logo-grid {
+    display: grid;
+    align-content: center;
+    min-width: 0;
+    gap: 16px;
+}
+
+.logo-grid--presenting {
+    grid-template-columns: 1fr;
+    width: min(590px, 100%);
+    justify-self: center;
+}
+
+.logo-grid--platinum {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.logo-grid--gold {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.logo-grid--community {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.sponsor-card {
+    position: relative;
+    display: grid;
+    min-height: 142px;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-radius: var(--panel-radius);
+    background:
+        linear-gradient(145deg,
+            rgba(255, 255, 255, 0.09),
+            rgba(255, 255, 255, 0.035));
+    color: var(--white);
+    text-decoration: none;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.07),
+        0 18px 44px rgba(0, 0, 0, 0.18);
+    backdrop-filter: blur(14px);
+    transition:
+        border-color 220ms ease,
+        background-color 220ms ease,
+        transform 220ms ease,
+        box-shadow 220ms ease;
+}
+
+.sponsor-card:hover {
+    border-color: rgba(123, 158, 255, 0.72);
+    background:
+        linear-gradient(145deg,
+            rgba(67, 111, 235, 0.23),
+            rgba(255, 255, 255, 0.04));
+    transform: translateY(-4px);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+        0 24px 55px rgba(0, 0, 0, 0.26);
+}
+
+.sponsor-card:focus-visible {
+    outline: 3px solid rgba(117, 153, 255, 0.58);
+    outline-offset: 4px;
+}
+
+.sponsor-card--hero {
+    min-height: 285px;
+}
+
+.sponsor-logo {
+    min-width: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.sponsor-logo strong {
+    display: block;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    letter-spacing: -0.03em;
+}
+
+.sponsor-logo small {
+    display: block;
+    margin-top: 8px;
+    color: rgba(255, 255, 255, 0.53);
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.sponsor-card--hero .sponsor-logo strong {
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/*
+      Replace the placeholder text with actual logo images:
+
+      <img src="logo.svg" alt="Company name">
+
+      The following rule keeps real logos visually consistent.
+    */
+.sponsor-logo img {
+    display: block;
+    max-width: 80%;
+    max-height: 68px;
+    margin: auto;
+    object-fit: contain;
+    filter: grayscale(1) brightness(0) invert(1);
+    opacity: 0.9;
+}
+
+/* =======================================================
+       FINAL CTA
+       ======================================================= */
+
+.sponsor-panel--cta {
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+
+.sponsor-cta {
+    width: min(780px, 100%);
+    margin: auto;
+}
+
+.sponsor-cta h2 {
+    margin: 0;
+    font-size: clamp(3rem, 7vw, 7rem);
+    line-height: 0.92;
+    letter-spacing: -0.07em;
+}
+
+.sponsor-cta p {
+    max-width: 620px;
+    margin: 28px auto 0;
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.sponsor-cta a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    margin-top: 34px;
+    padding: 0 25px;
+    border-radius: 10px;
+    background: var(--blue);
+    color: #fff;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 13px 34px rgba(47, 97, 242, 0.3);
+    transition:
+        transform 200ms ease,
+        box-shadow 200ms ease;
+}
+
+.sponsor-cta a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 45px rgba(47, 97, 242, 0.42);
+}
+
+/* =======================================================
+       INVISIBLE SCROLL STEPS
+       ======================================================= */
+
+/*
+      The step layer overlaps the sticky stage. It supplies the
+      scroll distance and the view timelines but has no visible content.
+    */
+.sponsor-steps {
+    position: relative;
+    z-index: 0;
+    margin-top: -100vh;
+    pointer-events: none;
+}
+
+.sponsor-step {
+    height: 120vh;
+}
+
+.sponsor-step--presenting {
+    view-timeline-name: --tier-presenting;
+    view-timeline-axis: block;
+}
+
+.sponsor-step--platinum {
+    view-timeline-name: --tier-platinum;
+    view-timeline-axis: block;
+}
+
+.sponsor-step--gold {
+    view-timeline-name: --tier-gold;
+    view-timeline-axis: block;
+}
+
+.sponsor-step--community {
+    view-timeline-name: --tier-community;
+    view-timeline-axis: block;
+}
+
+.sponsor-step--cta {
+    view-timeline-name: --tier-cta;
+    view-timeline-axis: block;
+}
+
+/* =======================================================
+       RESPONSIVE
+       ======================================================= */
+
+@media (max-width: 980px) {
+    .sponsor-panel {
+        grid-template-columns: 1fr;
+        align-content: center;
+        gap: 34px;
+        width: calc(100% - 100px);
+        padding-top: 100px;
+    }
+
+    .tier-copy {
+        max-width: 700px;
+    }
+
+    .tier-description {
+        max-width: 670px;
+        margin-top: 17px;
+    }
+
+    .tier-meta {
+        margin-top: 18px;
+    }
+
+    .logo-grid--community {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .sponsor-card {
+        min-height: 106px;
+    }
+
+    .sponsor-card--hero {
+        min-height: 178px;
+    }
+}
+
+@media (max-width: 680px) {
+    .sponsor-stage {
+        min-height: 680px;
+    }
+
+    .sponsor-header {
+        padding: 20px 17px;
+    }
+
+    .sponsor-header__hint {
+        display: none;
+    }
+
+    .sponsor-panel {
+        align-content: start;
+        width: calc(100% - 34px);
+        gap: 24px;
+        padding-top: 84px;
+        padding-bottom: 30px;
+        overflow-y: auto;
+    }
+
+    .tier-kicker {
+        margin-bottom: 11px;
+    }
+
+    .tier-title {
+        font-size: clamp(2.4rem, 14vw, 4rem);
+    }
+
+    .tier-description {
+        margin-top: 14px;
+        font-size: 0.88rem;
+        line-height: 1.55;
+    }
+
+    .tier-meta {
+        display: none;
+    }
+
+    .logo-grid--platinum,
+    .logo-grid--gold,
+    .logo-grid--community {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sponsor-card {
+        min-height: 91px;
+        border-radius: 14px;
+    }
+
+    .sponsor-card--hero {
+        min-height: 145px;
+    }
+
+    .sponsor-logo {
+        padding: 12px;
+    }
+
+    .sponsor-logo strong {
+        font-size: 0.86rem;
+    }
+
+    .sponsor-logo small {
+        margin-top: 4px;
+        font-size: 0.52rem;
+    }
+
+    .sponsor-step {
+        height: 135vh;
+    }
+}
+
+/* =======================================================
+       FALLBACK FOR BROWSERS WITHOUT SCROLL-DRIVEN ANIMATIONS
+       ======================================================= */
+
+/*
+      Because the request is HTML/CSS only, browsers without
+      animation-timeline cannot receive an equivalent interactive
+      polyfill. They get a readable stacked layout instead.
+    */
+@supports not (animation-timeline: view()) {
+    .sponsor-story {
+        min-height: auto;
+    }
+
+    .sponsor-stage {
+        position: relative;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 95px 0 40px;
+    }
+
+    .sponsor-header {
+        position: relative;
+        padding-top: 0;
+    }
+
+    .sponsor-panel {
+        position: relative;
+        inset: auto;
+        width: min(var(--content-width), calc(100% - 40px));
+        min-height: auto;
+        margin: 0 auto;
+        padding: 75px 0;
+        visibility: visible;
+        opacity: 1;
+        filter: none;
+        transform: none;
+        pointer-events: auto;
+        animation: none;
+    }
+
+    .sponsor-panel+.sponsor-panel {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .sponsor-steps {
+        display: none;
+    }
+}
+
+/* Footer */
+
+
+/* =======================================================
+       REDUCED MOTION
+       ======================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .sponsor-story {
+        min-height: auto;
+    }
+
+    .sponsor-stage {
+        position: relative;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        padding: 95px 0 40px;
+    }
+
+    .sponsor-header {
+        position: relative;
+        padding-top: 0;
+    }
+
+    .sponsor-panel {
+        position: relative;
+        inset: auto;
+        width: min(var(--content-width), calc(100% - 40px));
+        min-height: auto;
+        margin: 0 auto;
+        padding: 75px 0;
+        visibility: visible;
+        opacity: 1;
+        filter: none;
+        transform: none;
+        pointer-events: auto;
+        animation: none;
+    }
+
+    .sponsor-panel+.sponsor-panel {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .sponsor-steps {
+        display: none;
+    }
+}
