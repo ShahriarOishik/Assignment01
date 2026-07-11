@@ -366,10 +366,6 @@
     background-color: rgba(255, 255, 255, 0.15);
 }
 
-/* =========================
-   SCHEDULE SECTION
-========================= */
-
 .schedule-section {
     --schedule-blue: #2458e6;
     --schedule-dark: #0c1b2a;
@@ -390,7 +386,6 @@
     margin: 0 auto;
 }
 
-/* Hidden radio inputs */
 .day-radio {
     position: absolute;
     width: 0;
@@ -400,12 +395,10 @@
     pointer-events: none;
 }
 
-/* Hide all day events by default */
 .day-events {
     display: none;
 }
 
-/* Show the active day's events */
 #day1:checked~.schedule-container .day1-events {
     display: block;
 }
@@ -417,10 +410,6 @@
 #day3:checked~.schedule-container .day3-events {
     display: block;
 }
-
-/* =========================
-   SECTION HEADING
-========================= */
 
 .schedule-heading {
     display: flex;
@@ -478,10 +467,6 @@
     border-radius: 4px;
 }
 
-/* =========================
-   DAY SELECTOR
-========================= */
-
 .schedule-day-selector {
     display: inline-flex;
     gap: 8px;
@@ -524,7 +509,6 @@
     color: var(--schedule-dark);
 }
 
-/* Active day button styles via :checked */
 #day1:checked~.schedule-container label[for="day1"],
 #day2:checked~.schedule-container label[for="day2"],
 #day3:checked~.schedule-container label[for="day3"] {
@@ -537,10 +521,6 @@
     outline: 3px solid rgba(36, 88, 230, 0.3);
     outline-offset: 2px;
 }
-
-/* =========================
-   TIMELINE TRACK (scrollable)
-========================= */
 
 .day-events {
     overflow-x: auto;
@@ -577,7 +557,6 @@
     padding-bottom: 8px;
 }
 
-/* Horizontal timeline line */
 .schedule-track::before {
     position: absolute;
     top: 24px;
@@ -589,10 +568,6 @@
     content: "";
 }
 
-/* =========================
-   TIMELINE ITEMS
-========================= */
-
 .timeline-item {
     position: relative;
     flex: 0 0 300px;
@@ -600,7 +575,6 @@
     padding-top: 57px;
 }
 
-/* Point on horizontal timeline */
 .timeline-point {
     position: absolute;
     top: 15px;
@@ -614,7 +588,6 @@
     box-shadow: 0 0 0 2px var(--schedule-blue);
 }
 
-/* Connector from point to card */
 .timeline-item::after {
     position: absolute;
     top: 33px;
@@ -625,10 +598,6 @@
     background: #cad3e0;
     content: "";
 }
-
-/* =========================
-   EVENT CARD
-========================= */
 
 .event-card {
     display: flex;
@@ -732,10 +701,6 @@
     font-weight: 700;
 }
 
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
-
 @media (max-width: 900px) {
     .schedule-section {
         padding: 80px 20px;
@@ -819,10 +784,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/*
-      Demo content before and after the sponsor section.
-      Remove these sections when integrating into the real landing page.
-    */
 .normal-section {
     min-height: 82vh;
     display: grid;
@@ -856,15 +817,6 @@ html {
     line-height: 1.75;
 }
 
-/* =======================================================
-       SPONSOR SCROLL STORY
-       ======================================================= */
-
-/*
-      Each step creates a separate view timeline.
-      timeline-scope makes those timelines available to the
-      sticky panels elsewhere inside this same section.
-    */
 .sponsor-story {
     position: relative;
     min-height: 600vh;
@@ -878,10 +830,6 @@ html {
         --tier-cta;
 }
 
-/*
-      The stage remains fixed while the invisible step elements
-      move behind it. The sponsor text and logos never translate.
-    */
 .sponsor-stage {
     position: sticky;
     top: 0;
@@ -966,10 +914,6 @@ html {
     font-size: 0.78rem;
 }
 
-/* =======================================================
-       FIXED PANELS
-       ======================================================= */
-
 .sponsor-panel {
     position: absolute;
     inset: 0;
@@ -982,11 +926,6 @@ html {
     margin: auto;
     padding-top: 90px;
     padding-bottom: 55px;
-
-    /*
-        Default state. Panels remain in exactly the same position.
-        Only opacity, blur, and subtle scale are animated.
-      */
     visibility: hidden;
     opacity: 0;
     filter: blur(8px);
@@ -999,13 +938,6 @@ html {
     animation-fill-mode: both;
 }
 
-/*
-      The lifecycle is:
-      0%–18%   fade in
-      18%–72%  remain fixed and fully visible
-      72%–92%  fade out
-      92%–100% clear gap
-    */
 @keyframes tier-appear-hold-disappear {
     0% {
         visibility: visible;
@@ -1048,10 +980,6 @@ html {
     }
 }
 
-/*
-      Each sponsor panel listens to its matching invisible step.
-      No JavaScript is involved.
-    */
 .sponsor-panel--presenting {
     animation-name: tier-appear-hold-disappear;
     animation-timeline: --tier-presenting;
@@ -1081,10 +1009,6 @@ html {
     animation-timeline: --tier-cta;
     animation-range: cover 0% cover 100%;
 }
-
-/* =======================================================
-       TIER COPY
-       ======================================================= */
 
 .tier-copy {
     max-width: 470px;
@@ -1139,10 +1063,6 @@ html {
     color: rgba(255, 255, 255, 0.73);
     font-size: 0.73rem;
 }
-
-/* =======================================================
-       LOGO GRIDS
-       ======================================================= */
 
 .logo-grid {
     display: grid;
@@ -1241,13 +1161,6 @@ html {
     font-size: clamp(2.5rem, 5vw, 4.5rem);
 }
 
-/*
-      Replace the placeholder text with actual logo images:
-
-      <img src="logo.svg" alt="Company name">
-
-      The following rule keeps real logos visually consistent.
-    */
 .sponsor-logo img {
     display: block;
     max-width: 80%;
@@ -1257,10 +1170,6 @@ html {
     filter: grayscale(1) brightness(0) invert(1);
     opacity: 0.9;
 }
-
-/* =======================================================
-       FINAL CTA
-       ======================================================= */
 
 .sponsor-panel--cta {
     grid-template-columns: 1fr;
@@ -1309,14 +1218,6 @@ html {
     box-shadow: 0 18px 45px rgba(47, 97, 242, 0.42);
 }
 
-/* =======================================================
-       INVISIBLE SCROLL STEPS
-       ======================================================= */
-
-/*
-      The step layer overlaps the sticky stage. It supplies the
-      scroll distance and the view timelines but has no visible content.
-    */
 .sponsor-steps {
     position: relative;
     z-index: 0;
@@ -1352,10 +1253,6 @@ html {
     view-timeline-name: --tier-cta;
     view-timeline-axis: block;
 }
-
-/* =======================================================
-       RESPONSIVE
-       ======================================================= */
 
 @media (max-width: 980px) {
     .sponsor-panel {
@@ -1465,15 +1362,6 @@ html {
     }
 }
 
-/* =======================================================
-       FALLBACK FOR BROWSERS WITHOUT SCROLL-DRIVEN ANIMATIONS
-       ======================================================= */
-
-/*
-      Because the request is HTML/CSS only, browsers without
-      animation-timeline cannot receive an equivalent interactive
-      polyfill. They get a readable stacked layout instead.
-    */
 @supports not (animation-timeline: view()) {
     .sponsor-story {
         min-height: auto;
@@ -1516,12 +1404,47 @@ html {
     }
 }
 
-/* Footer */
+.site-footer {
+    background-color: #0d1b2a;
+    color: white;
+}
 
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+}
 
-/* =======================================================
-       REDUCED MOTION
-       ======================================================= */
+.icon {
+    height: 30px;
+    width: 30px;
+    border: 1px solid #2458e6;
+    padding: 3px;
+    border-radius: 50px;
+}
+
+.icon:hover {
+    filter: brightness(0.6);
+    border-color: #1a3fa0;
+}
+
+.footer-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0 30px;
+}
+
+.footer-bottom {
+    padding: 16px 30px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.4);
+    text-align: center;
+}
 
 @media (prefers-reduced-motion: reduce) {
     .sponsor-story {
