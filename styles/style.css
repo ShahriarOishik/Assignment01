@@ -163,7 +163,145 @@
 }
 
 .package-section {
+    padding: 80px 100px;
+    background-color: white;
+}
+
+.package-section-heading {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.package-section-heading h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(33, 33, 33);
+    margin-bottom: 10px;
+    font-size: 48px;
+}
+
+.package-section-heading p {
+    font-size: 18px;
+    color: #575757;
+    font-size: 16px;
+}
+
+.package-cards {
+    display: flex;
     justify-content: center;
+    gap: 20px;
+    max-width: 1160px;
+    margin: 0 auto;
+}
+
+.pcards {
+    border: 1px solid rgb(231, 231, 231);
+    border-radius: 10px;
+    padding: 30px 30px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.pcards p:first-child {
+    font-size: 14px;
+    font-weight: 700;
+    color: #575757;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.pcards p:nth-child(2) {
+    font-size: 40px;
+    font-weight: bold;
+    color: #0d1b2a;
+    margin-bottom: 5px;
+}
+
+.pcards p:nth-child(3) {
+    font-size: 14px;
+    color: #575757;
+    margin-bottom: 15px;
+}
+
+.pcards hr {
+    border: none;
+    border-top: 1px solid rgb(231, 231, 231);
+    margin-bottom: 20px;
+}
+
+.pcards ul {
+    flex: 1;
+    margin-bottom: 25px;
+}
+
+.pcards ul li {
+    padding: 6px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.pcards ul li::marker {
+    color: #2563eb;
+}
+
+.pcards button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #2563eb;
+    background-color: white;
+    color: #2563eb;
+    cursor: pointer;
+}
+
+.pcards button:hover {
+    background-color: rgb(0, 81, 255);
+    color: white;
+}
+
+.pro-card {
+    background-color: #0d1b2a;
+}
+
+
+.pro-card p:first-child {
+    color: #93c5fd;
+}
+
+.pro-card p:nth-child(2) {
+    color: white;
+}
+
+.pro-card p:nth-child(3) {
+    color: white;
+    opacity: 50%;
+}
+
+.pro-card hr {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.pro-card ul li {
+    color: white;
+}
+
+.pro-card ul li::marker {
+    color: #60a5fa;
+}
+
+.pro-card button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+}
+
+.pro-card button:hover {
+    background-color: #e6e6e6;
+    color: #2563eb;
 }
